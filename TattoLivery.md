@@ -22,4 +22,4 @@ https://user-images.githubusercontent.com/49998080/113300761-a3936500-92d4-11eb-
 
 _**DIAGRAMA DE ESTADO (PEDIDO)- TattoLivery**_
 
-https://user-images.githubusercontent.com/49998080/113300844-bdcd4300-92d4-11eb-8798-05ebe34f8f9c.PNG
+https://user-images.githubusercontent.com/49998080/113303601-9e83e500-92d7-11eb-9dff-8e522fe121a9.PNG
