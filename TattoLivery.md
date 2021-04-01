@@ -14,6 +14,12 @@ Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reco
 
 _**DIAGRAMA DE ATIVIDADES - TattoLivery**_
 
-FUNÇÃO PRINCIPAL: Realizar Venda
+https://user-images.githubusercontent.com/49998080/113300618-78a91100-92d4-11eb-831c-369532c6f190.PNG
 
-https://user-images.githubusercontent.com/49998080/111040122-7c055700-8410-11eb-8423-0c52594a47e8.jpg
+_**DIAGRAMA DE CLASSE DE DOMÍNIO- TattoLivery**_
+
+https://user-images.githubusercontent.com/49998080/113300761-a3936500-92d4-11eb-9b29-378701cd6b63.PNG
+
+_**DIAGRAMA DE ESTADO (PEDIDO)- TattoLivery**_
+
+https://user-images.githubusercontent.com/49998080/113300844-bdcd4300-92d4-11eb-8798-05ebe34f8f9c.PNG
