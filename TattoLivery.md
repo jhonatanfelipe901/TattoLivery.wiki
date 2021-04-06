@@ -18,7 +18,7 @@ https://user-images.githubusercontent.com/49998080/113300618-78a91100-92d4-11eb-
 
 _**DIAGRAMA DE CLASSE DE DOMÍNIO- TattoLivery**_
 
-https://user-images.githubusercontent.com/49998080/113300761-a3936500-92d4-11eb-9b29-378701cd6b63.PNG
+https://user-images.githubusercontent.com/49998080/113721226-b687aa00-96c5-11eb-8826-341063df090e.PNG
 
 _**DIAGRAMA DE ESTADO (PEDIDO)- TattoLivery**_
 
