@@ -18,8 +18,12 @@ https://user-images.githubusercontent.com/49998080/113300618-78a91100-92d4-11eb-
 
 _**DIAGRAMA DE CLASSE DE DOMÍNIO- TattoLivery**_
 
-https://user-images.githubusercontent.com/49998080/113721226-b687aa00-96c5-11eb-8826-341063df090e.PNG
+https://user-images.githubusercontent.com/49998080/115122401-2af7fe00-9f8e-11eb-9625-afd1308f1fbc.PNG
 
 _**DIAGRAMA DE ESTADO (PEDIDO)- TattoLivery**_
 
 https://user-images.githubusercontent.com/49998080/113303601-9e83e500-92d7-11eb-9dff-8e522fe121a9.PNG
+
+_**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
+
+https://user-images.githubusercontent.com/49998080/115122460-64306e00-9f8e-11eb-9d07-94f4ab357cd5.PNG
