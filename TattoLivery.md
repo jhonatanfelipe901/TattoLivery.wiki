@@ -26,4 +26,4 @@ https://user-images.githubusercontent.com/49998080/113303601-9e83e500-92d7-11eb-
 
 _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
-https://user-images.githubusercontent.com/49998080/115122460-64306e00-9f8e-11eb-9d07-94f4ab357cd5.PNG
+https://user-images.githubusercontent.com/49998080/115122515-ae195400-9f8e-11eb-964b-59684a702f76.PNG
