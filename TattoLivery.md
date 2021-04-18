@@ -24,6 +24,10 @@ _**DIAGRAMA DE ESTADO (PEDIDO)- TattoLivery**_
 
 https://user-images.githubusercontent.com/49998080/113303601-9e83e500-92d7-11eb-9dff-8e522fe121a9.PNG
 
+_**TELAS PROTÓTIPO - TattoLivery**_
+
+https://www.figma.com/file/cvYrAMBhvvJKpvNoXXPlMb/Prototyping-in-Figma?node-id=0%3A1
+
 _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
 https://user-images.githubusercontent.com/49998080/115122515-ae195400-9f8e-11eb-964b-59684a702f76.PNG
