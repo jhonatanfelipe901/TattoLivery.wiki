@@ -31,3 +31,7 @@ https://www.figma.com/file/cvYrAMBhvvJKpvNoXXPlMb/Prototyping-in-Figma?node-id=0
 _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
 https://user-images.githubusercontent.com/49998080/115122515-ae195400-9f8e-11eb-964b-59684a702f76.PNG
+
+_**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
+
+https://user-images.githubusercontent.com/49998080/115153766-f77ca880-a04d-11eb-81a3-e8022ae685b0.PNG
