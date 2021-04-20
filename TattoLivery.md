@@ -32,6 +32,18 @@ _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
 https://user-images.githubusercontent.com/49998080/115122515-ae195400-9f8e-11eb-964b-59684a702f76.PNG
 
-_**DIAGRAMA DE CASO DE USO - FAZER PEDIDO**_
+_**DIAGRAMA DE CASO DE USO - INSERIR FORMA DE PAGAMENTO (Cliente)**_
 
-https://user-images.githubusercontent.com/49998080/115153766-f77ca880-a04d-11eb-81a3-e8022ae685b0.PNG
+https://user-images.githubusercontent.com/49998080/115336436-9f40c600-a175-11eb-977d-83760f573b0c.PNG
+
+_**DIAGRAMA DE CASO DE USO - SOLICITAR PEDIDO (Cliente)**_
+
+https://user-images.githubusercontent.com/49998080/115336490-bb446780-a175-11eb-89aa-d90ff8941a24.PNG
+
+_**DIAGRAMA DE CASO DE USO - CADASTRAR SERVIÇO (Tatuador)**_
+
+https://user-images.githubusercontent.com/49998080/115336577-df07ad80-a175-11eb-956e-e8178bd38dfd.PNG
+
+_**DIAGRAMA DE CASO DE USO - INSERIR TATUAGEM (Tatuador)**_
+
+https://user-images.githubusercontent.com/49998080/115336592-e5962500-a175-11eb-9a27-0392d3793b2f.PNG)
