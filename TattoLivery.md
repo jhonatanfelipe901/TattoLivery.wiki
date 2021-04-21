@@ -42,8 +42,6 @@ https://user-images.githubusercontent.com/49998080/115493150-9285a600-a239-11eb-
 https://user-images.githubusercontent.com/49998080/115493446-2ce5e980-a23a-11eb-8895-68e4050c3e0f.PNG
 
 
-***
-
 **CLIENTE - SOLICITAR PEDIDO**
 
 https://user-images.githubusercontent.com/49998080/115493527-4a1ab800-a23a-11eb-8980-ab78a9b5e8a6.PNG
