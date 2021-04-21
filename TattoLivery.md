@@ -26,7 +26,7 @@ https://user-images.githubusercontent.com/49998080/113303601-9e83e500-92d7-11eb-
 
 _**TELAS PROTÓTIPO - TattoLivery**_
 
-https://www.figma.com/file/cvYrAMBhvvJKpvNoXXPlMb/Prototyping-in-Figma?node-id=0%3A1
+https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&scaling=min-zoom&page-id=0%3A1
 
 _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
