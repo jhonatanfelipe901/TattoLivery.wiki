@@ -50,6 +50,6 @@ https://user-images.githubusercontent.com/49998080/115493527-4a1ab800-a23a-11eb-
 
 https://user-images.githubusercontent.com/49998080/115493687-982fbb80-a23a-11eb-9ae1-fe9dc81da388.PNG
 
-**CLIENTE - SOLICITAR PEDIDO**
+**TATUADOR - VERIFICAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/115493527-4a1ab800-a23a-11eb-8980-ab78a9b5e8a6.PNG
+https://user-images.githubusercontent.com/49998080/115495049-2f960e00-a23d-11eb-972b-fe86fcddbac0.PNG
