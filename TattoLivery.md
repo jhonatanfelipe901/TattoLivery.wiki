@@ -40,6 +40,8 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 
 ### DIAGRAMAS DE CASO DE USO
 
+***
+
 **CLIENTE - INSERIR FORMA DE PAGAMENTO**
 
 https://user-images.githubusercontent.com/49998080/115615419-539d3200-a2c5-11eb-9125-d0d4e1ae72e6.PNG
@@ -59,6 +61,7 @@ https://user-images.githubusercontent.com/49998080/115615857-dcb46900-a2c5-11eb-
 ***
 
 ### DIAGRAMAS DE SEQUÊNCIA
+***
 
 **CLIENTE - INSERIR FORMA DE PAGAMENTO**
 
