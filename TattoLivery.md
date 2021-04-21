@@ -19,6 +19,8 @@ FUNÇÃO PRINCIPAL:
 
 https://user-images.githubusercontent.com/49998080/115493014-53575500-a239-11eb-9d64-d99f3509f4d3.PNG
 
+>
+
 ### DIAGRAMA DE CLASSE DE DOMÍNIO
 
 https://user-images.githubusercontent.com/49998080/115493086-7255e700-a239-11eb-8821-ef48b3613d58.PNG
