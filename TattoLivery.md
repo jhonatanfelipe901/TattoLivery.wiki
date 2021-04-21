@@ -42,19 +42,38 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 
 **CLIENTE - INSERIR FORMA DE PAGAMENTO**
 
-https://user-images.githubusercontent.com/49998080/115493446-2ce5e980-a23a-11eb-8895-68e4050c3e0f.PNG
-
+https://user-images.githubusercontent.com/49998080/115615419-539d3200-a2c5-11eb-9125-d0d4e1ae72e6.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/115493527-4a1ab800-a23a-11eb-8980-ab78a9b5e8a6.PNG
+https://user-images.githubusercontent.com/49998080/115615452-5ef05d80-a2c5-11eb-8402-e8bab75b31e4.PNG
 
 **TATUADOR - INSERIR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/115493687-982fbb80-a23a-11eb-9ae1-fe9dc81da388.PNG
+https://user-images.githubusercontent.com/49998080/115615547-7d565900-a2c5-11eb-870b-a5a7a51fe956.PNG
 
-**TATUADOR - VERIFICAR PEDIDO**
+**TATUADOR - EDITAR PEDIDOS**
 
-https://user-images.githubusercontent.com/49998080/115495049-2f960e00-a23d-11eb-972b-fe86fcddbac0.PNG
+https://user-images.githubusercontent.com/49998080/115615857-dcb46900-a2c5-11eb-9252-40c20f25ca9a.PNG
+
+***
+
+### DIAGRAMAS DE SEQUÊNCIA
+
+**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+
+https://user-images.githubusercontent.com/49998080/115615921-eccc4880-a2c5-11eb-87f9-a045f175dcd5.PNG
+
+**CLIENTE - SOLICITAR PEDIDO**
+
+https://user-images.githubusercontent.com/49998080/115615952-f655b080-a2c5-11eb-8f47-dab81642fc9a.PNG
+
+**TATUADOR - INSERIR TATUAGEM**
+
+https://user-images.githubusercontent.com/49998080/115616017-11282500-a2c6-11eb-9806-52651e28da1a.PNG
+
+**TATUADOR - EDITAR PEDIDOS**
+
+https://user-images.githubusercontent.com/49998080/115615979-fe155500-a2c5-11eb-8bce-34c5772cc60e.PNG
 
 ***
