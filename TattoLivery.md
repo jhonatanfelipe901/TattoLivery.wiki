@@ -6,12 +6,11 @@ Jhonatan Felipe do Nascimento, 32091982, git: jhonatanfelipe901
 
 _**INTRODUÇÃO**_
 
-TattoLivery- Este projeto é um sistema de vendas de livros. A ideia principal é que lojas de livros usem esse projeto para facilitar o seu negócio de vendas. Nós prezamos por qualidade, assertividade e facilidade para a área de vendas das livrarias.
-
-O projeto LivraBook consiste na criação de um sistema que seja reutilizável por varias livrarias. Dessa forma, diversas lojas poderão ter acesso a inúmeras
-funcionalidades pensadas somente nas principais dificuldades que as livrarias passam diariamente. Além disso, algumas funções do sistema poderá ser customizada de acordo com a preferência da livraria.
-
-Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e as livrarias.
+**TattoLivery** - Este projeto tem o intuito de criar a possibilidade das pessoas conseguirem fazer tatuagens em casa via delivery. 
+>
+**Como funciona**: Os tatuadores acessam a plataforma e postam a foto da tatto que desejam fazer junto com a descrição. Depois disso, o usuário decide se aceita o serviço ou não exatamente conforme especificado pelo tatuador. Simples assim. Dessa forma, nosso sistema age de forma clara e preenche um grande 'gap' dos serviços de delivery na nossa sociedade atual: que é a tatuagem via delivery. Com qualidade, assertividade e facilidade nós iremos concluir esse objetivo!
+>
+**Em síntese**, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e os serviços de tatuagens.
 
 ### DIAGRAMA DE ATIVIDADES
 
