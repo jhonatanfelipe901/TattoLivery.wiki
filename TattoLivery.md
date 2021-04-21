@@ -37,7 +37,6 @@ https://user-images.githubusercontent.com/49998080/115493150-9285a600-a239-11eb-
 
 https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&scaling=min-zoom&page-id=0%3A1
 
-
 ***
 
 ### DIAGRAMAS DE CASO DE USO
