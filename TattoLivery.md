@@ -30,7 +30,7 @@ https://www.figma.com/file/cvYrAMBhvvJKpvNoXXPlMb/Prototyping-in-Figma?node-id=0
 
 _**DIAGRAMA DE ESTADO (TELAS) PROTÓTIPO - TattoLivery**_
 
-https://user-images.githubusercontent.com/49998080/115122515-ae195400-9f8e-11eb-964b-59684a702f76.PNG
+https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&scaling=min-zoom&page-id=0%3A1
 
 _**DIAGRAMA DE CASO DE USO - INSERIR FORMA DE PAGAMENTO (Cliente)**_
 
