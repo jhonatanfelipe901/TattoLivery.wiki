@@ -13,17 +13,17 @@ funcionalidades pensadas somente nas principais dificuldades que as livrarias pa
 
 Em síntese, nosso papel é entregar um trabalho de qualidade que possa ser reconhecido como um grande desenlace entre a tecnologia e as livrarias.
 
-_**DIAGRAMA DE ATIVIDADES**_
+### DIAGRAMA DE ATIVIDADES
 
 FUNÇÃO PRINCIPAL:
 
 https://user-images.githubusercontent.com/49998080/115493014-53575500-a239-11eb-9d64-d99f3509f4d3.PNG
 
-_**DIAGRAMA DE CLASSE DE DOMÍNIO**_
+### DIAGRAMA DE CLASSE DE DOMÍNIO
 
 https://user-images.githubusercontent.com/49998080/115493086-7255e700-a239-11eb-8821-ef48b3613d58.PNG
 
-_**DIAGRAMA DE ESTADO - ENTIDADE PEDIDO**_
+### DIAGRAMA DE ESTADO - ENTIDADE PEDIDO
 
 https://user-images.githubusercontent.com/49998080/115493150-9285a600-a239-11eb-9fde-b4c0e743fd29.PNG
 
