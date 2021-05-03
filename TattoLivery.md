@@ -70,7 +70,7 @@ https://user-images.githubusercontent.com/49998080/115615921-eccc4880-a2c5-11eb-
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/115615952-f655b080-a2c5-11eb-8f47-dab81642fc9a.PNG
+https://user-images.githubusercontent.com/49998080/116835020-052a4600-ab97-11eb-8dc7-90b8b605ff84.PNG
 
 **TATUADOR - INSERIR TATUAGEM**
 
