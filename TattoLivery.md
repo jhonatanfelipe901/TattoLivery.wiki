@@ -74,7 +74,7 @@ https://user-images.githubusercontent.com/49998080/116835020-052a4600-ab97-11eb-
 
 **TATUADOR - INSERIR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/115616017-11282500-a2c6-11eb-9806-52651e28da1a.PNG
+https://user-images.githubusercontent.com/49998080/116835133-94cff480-ab97-11eb-93f2-b3b788eb9162.PNG
 
 **TATUADOR - EDITAR PEDIDOS**
 
