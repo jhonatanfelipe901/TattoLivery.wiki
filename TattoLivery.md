@@ -108,5 +108,19 @@ https://user-images.githubusercontent.com/49998080/117710573-a709ee00-b1a8-11eb-
 
 ==================================================================================
 
-**DIAGRAMA DE CLASSE - PADRÃO GRASP**
+**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+
+https://user-images.githubusercontent.com/49998080/117731363-69b35980-b1c4-11eb-9750-81bae452f1d2.PNG
+
+**CLIENTE - SOLICITAR PEDIDO**
+
+https://user-images.githubusercontent.com/49998080/117731423-7932a280-b1c4-11eb-9b6b-1c19aa38d26a.PNG
+
+**TATUADOR - INSERIR TATUAGEM**
+
+https://user-images.githubusercontent.com/49998080/117710606-b12bec80-b1a8-11eb-83f1-91677c2111a1.PNG
+
+**TATUADOR - EDITAR PEDIDOS**
+
+https://user-images.githubusercontent.com/49998080/117731437-80f24700-b1c4-11eb-98ce-71145198844f.PNG
 
