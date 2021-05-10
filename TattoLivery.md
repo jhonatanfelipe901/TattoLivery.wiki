@@ -60,7 +60,7 @@ https://user-images.githubusercontent.com/49998080/115615857-dcb46900-a2c5-11eb-
 
 ***
 
-### DIAGRAMAS DE SEQUÊNCIA
+### DIAGRAMAS DE SEQUÊNCIA - ESPECIFICAÇÃO CASO DE USO
 
 ==================================================================================
 
@@ -79,5 +79,27 @@ https://user-images.githubusercontent.com/49998080/116835133-94cff480-ab97-11eb-
 **TATUADOR - EDITAR PEDIDOS**
 
 https://user-images.githubusercontent.com/49998080/115615979-fe155500-a2c5-11eb-8bce-34c5772cc60e.PNG
+
+***
+
+### DIAGRAMAS DE SEQUÊNCIA - PADRÃO GRASP
+
+==================================================================================
+
+**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+
+https://user-images.githubusercontent.com/49998080/117710229-44b0ed80-b1a8-11eb-8f80-ef2ebcb7df27.PNG
+
+**CLIENTE - SOLICITAR PEDIDO**
+
+https://user-images.githubusercontent.com/49998080/117710294-55f9fa00-b1a8-11eb-8ae9-6eb4957922f1.PNG
+
+**TATUADOR - INSERIR TATUAGEM**
+
+https://user-images.githubusercontent.com/49998080/117710355-67db9d00-b1a8-11eb-8995-d5e34a4796bc.PNG
+
+**TATUADOR - EDITAR PEDIDOS**
+
+https://user-images.githubusercontent.com/49998080/117710322-5eeacb80-b1a8-11eb-94b9-ca7c48da9634.PNG)
 
 ***
