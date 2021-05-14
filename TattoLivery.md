@@ -100,4 +100,4 @@ https://user-images.githubusercontent.com/49998080/118330309-f9674980-b4dd-11eb-
 
 **TATUADOR - EDITAR DADOS TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/118202799-0843f280-b431-11eb-8139-139500359aab.PNG
+https://user-images.githubusercontent.com/49998080/118331760-68916d80-b4df-11eb-941b-c5339b1690d2.PNG
