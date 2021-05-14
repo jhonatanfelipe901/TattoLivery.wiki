@@ -94,10 +94,10 @@ https://user-images.githubusercontent.com/49998080/118202080-80111d80-b42f-11eb-
 
 https://user-images.githubusercontent.com/49998080/118202661-c3b85700-b430-11eb-8914-cf4bd5f6f787.PNG
 
-**TATUADOR - INSERIR TATUAGEM**
+**TATUADOR - REGISTRAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/117710606-b12bec80-b1a8-11eb-83f1-91677c2111a1.PNG
+https://user-images.githubusercontent.com/49998080/118202859-27db1b00-b431-11eb-9927-7f91a1db71d4.PNG
 
-**TATUADOR - EDITAR DADOS PEDIDO**
+**TATUADOR - EDITAR DADOS TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/118202159-b2bb1600-b42f-11eb-8738-041ac6ca76ba.PNG
+https://user-images.githubusercontent.com/49998080/118202799-0843f280-b431-11eb-8139-139500359aab.PNG
