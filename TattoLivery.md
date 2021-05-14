@@ -96,7 +96,7 @@ https://user-images.githubusercontent.com/49998080/118208810-cbcac380-b43d-11eb-
 
 **TATUADOR - REGISTRAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/118329234-194a3d80-b4dd-11eb-9ad8-9ff703809502.PNG
+https://user-images.githubusercontent.com/49998080/118329377-4c8ccc80-b4dd-11eb-9c9f-08461fa7ed27.PNG
 
 **TATUADOR - EDITAR DADOS TATUAGEM**
 
