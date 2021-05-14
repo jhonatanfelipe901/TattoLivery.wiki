@@ -86,13 +86,13 @@ https://user-images.githubusercontent.com/49998080/115615979-fe155500-a2c5-11eb-
 
 ==================================================================================
 
-**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+**CLIENTE - FORNECER FORMA PAGAMENTO**
 
 https://user-images.githubusercontent.com/49998080/118202080-80111d80-b42f-11eb-9520-e1e9b70f7568.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/118202661-c3b85700-b430-11eb-8914-cf4bd5f6f787.PNG
+https://user-images.githubusercontent.com/49998080/118208810-cbcac380-b43d-11eb-9096-a28bd6df99cd.PNG
 
 **TATUADOR - REGISTRAR TATUAGEM**
 
