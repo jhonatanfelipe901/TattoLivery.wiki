@@ -42,21 +42,21 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 
 ==================================================================================
 
-**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+**CLIENTE - FORNECER FORMA DE PAGAMENTO**
 
-https://user-images.githubusercontent.com/49998080/115615419-539d3200-a2c5-11eb-9125-d0d4e1ae72e6.PNG
+https://user-images.githubusercontent.com/49998080/118201896-f5302300-b42e-11eb-8230-bbcc3bc46a48.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/115615452-5ef05d80-a2c5-11eb-8402-e8bab75b31e4.PNG
+https://user-images.githubusercontent.com/49998080/118201933-12fd8800-b42f-11eb-8548-4c4baaa50d27.PNG
 
-**TATUADOR - INSERIR TATUAGEM**
+**TATUADOR - REGISTRAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/115615547-7d565900-a2c5-11eb-870b-a5a7a51fe956.PNG
+https://user-images.githubusercontent.com/49998080/118201949-227cd100-b42f-11eb-8de8-4f4f0dd3c24a.PNG
 
-**TATUADOR - EDITAR PEDIDOS**
+**TATUADOR - EDITAR DADOS TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/115615857-dcb46900-a2c5-11eb-9252-40c20f25ca9a.PNG
+https://user-images.githubusercontent.com/49998080/118201964-2c9ecf80-b42f-11eb-81d4-7bc0cbf32be1.PNG
 
 ***
 
@@ -64,19 +64,19 @@ https://user-images.githubusercontent.com/49998080/115615857-dcb46900-a2c5-11eb-
 
 ==================================================================================
 
-**CLIENTE - INSERIR FORMA DE PAGAMENTO**
+**CLIENTE - FORNECER FORMA DE PAGAMENTO**
 
-https://user-images.githubusercontent.com/49998080/115615921-eccc4880-a2c5-11eb-87f9-a045f175dcd5.PNG
+https://user-images.githubusercontent.com/49998080/118202080-80111d80-b42f-11eb-9520-e1e9b70f7568.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/116835020-052a4600-ab97-11eb-8dc7-90b8b605ff84.PNG
+https://user-images.githubusercontent.com/49998080/118202099-8a331c00-b42f-11eb-92c6-13f0d1f93ecc.PNG
 
-**TATUADOR - INSERIR TATUAGEM**
+**TATUADOR - REGISTRAR TATUAGEM**
 
 https://user-images.githubusercontent.com/49998080/116835133-94cff480-ab97-11eb-93f2-b3b788eb9162.PNG
 
-**TATUADOR - EDITAR PEDIDOS**
+**TATUADOR - EDITAR DADOS TATUAGEM**
 
 https://user-images.githubusercontent.com/49998080/115615979-fe155500-a2c5-11eb-8bce-34c5772cc60e.PNG
 
@@ -88,7 +88,7 @@ https://user-images.githubusercontent.com/49998080/115615979-fe155500-a2c5-11eb-
 
 **CLIENTE - INSERIR FORMA DE PAGAMENTO**
 
-https://user-images.githubusercontent.com/49998080/117710459-893c8900-b1a8-11eb-8118-862367befb3c.PNG
+https://user-images.githubusercontent.com/49998080/118202080-80111d80-b42f-11eb-9520-e1e9b70f7568.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
@@ -98,29 +98,6 @@ https://user-images.githubusercontent.com/49998080/117710549-9f4a4980-b1a8-11eb-
 
 https://user-images.githubusercontent.com/49998080/117710606-b12bec80-b1a8-11eb-83f1-91677c2111a1.PNG
 
-**TATUADOR - EDITAR PEDIDOS**
+**TATUADOR - EDITAR DADOS PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/117710573-a709ee00-b1a8-11eb-80ac-42fbe18833b8.PNG
-
-***
-
-### DIAGRAMA DE CLASSE - PADRÃO GRASP
-
-==================================================================================
-
-**CLIENTE - INSERIR FORMA DE PAGAMENTO**
-
-https://user-images.githubusercontent.com/49998080/117731363-69b35980-b1c4-11eb-9750-81bae452f1d2.PNG
-
-**CLIENTE - SOLICITAR PEDIDO**
-
-https://user-images.githubusercontent.com/49998080/117731423-7932a280-b1c4-11eb-9b6b-1c19aa38d26a.PNG
-
-**TATUADOR - INSERIR TATUAGEM**
-
-https://user-images.githubusercontent.com/49998080/117710606-b12bec80-b1a8-11eb-83f1-91677c2111a1.PNG
-
-**TATUADOR - EDITAR PEDIDOS**
-
-https://user-images.githubusercontent.com/49998080/117731437-80f24700-b1c4-11eb-98ce-71145198844f.PNG
-
+https://user-images.githubusercontent.com/49998080/118202159-b2bb1600-b42f-11eb-8738-041ac6ca76ba.PNG
