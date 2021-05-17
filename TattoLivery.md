@@ -101,3 +101,10 @@ https://user-images.githubusercontent.com/49998080/118330309-f9674980-b4dd-11eb-
 **TATUADOR - EDITAR DADOS TATUAGEM**
 
 https://user-images.githubusercontent.com/49998080/118331760-68916d80-b4df-11eb-941b-c5339b1690d2.PNG
+
+***
+
+### DIAGRAMA DE CLASSE (GRASP) - PROJETO DETALHADO
+
+==================================================================================
+https://user-images.githubusercontent.com/49998080/118429810-e5bc0e80-b6a8-11eb-9dc9-78e6cb3e891c.PNG
