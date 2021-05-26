@@ -39,7 +39,7 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 https://user-images.githubusercontent.com/49998080/119726213-41c02900-be47-11eb-9f79-40b6ef1d48ca.PNG
 ***
 
-### DIAGRAMS DE CASO DE USO - PROJETO
+### DIAGRAMA DE CASO DE USO - PROJETO
 
 ==================================================================================
 
