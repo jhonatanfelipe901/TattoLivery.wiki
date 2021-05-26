@@ -53,12 +53,11 @@ https://user-images.githubusercontent.com/49998080/119725926-e7bf6380-be46-11eb-
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/118317255-2f9ccd00-b4ce-11eb-8a00-7eac88643328.PNG
-
+https://user-images.githubusercontent.com/49998080/119745397-6a0a5080-be64-11eb-8771-95554b1c2a80.PNG
 
 **TATUADOR - POSTAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/118317373-5d821180-b4ce-11eb-8552-0c210a8c2f9f.PNG
+https://user-images.githubusercontent.com/49998080/119745420-755d7c00-be64-11eb-8ba6-0ce9dc839d67.PNG
 
 ***
 
