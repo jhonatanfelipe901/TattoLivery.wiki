@@ -14,21 +14,19 @@ _**INTRODUÇÃO**_
 
 ### DIAGRAMA DE ATIVIDADES
 
-https://user-images.githubusercontent.com/49998080/115493014-53575500-a239-11eb-9d64-d99f3509f4d3.PNG
+https://user-images.githubusercontent.com/49998080/119726131-26edb480-be47-11eb-8563-70bb61716086.PNG
 
 ***
 
 ### DIAGRAMA DE CLASSE DE DOMÍNIO
 
-https://user-images.githubusercontent.com/49998080/115493086-7255e700-a239-11eb-8821-ef48b3613d58.PNG
-
+https://user-images.githubusercontent.com/49998080/119726088-163d3e80-be47-11eb-8b20-066dce7a5e85.PNG
 
 ***
 
-### DIAGRAMA DE ESTADO - ENTIDADE PEDIDO
+### DIAGRAMA DE ESTADO - PAGAMENTO
 
-https://user-images.githubusercontent.com/49998080/115493150-9285a600-a239-11eb-9fde-b4c0e743fd29.PNG
-
+https://user-images.githubusercontent.com/49998080/119726038-06255f00-be47-11eb-8cb8-74370b820f56.PNG
 
 ***
 
@@ -36,27 +34,16 @@ https://user-images.githubusercontent.com/49998080/115493150-9285a600-a239-11eb-
 
 https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&scaling=min-zoom&page-id=0%3A1
 
+**DIAGRAMA DE ESTADO - TELAS**
+
+https://user-images.githubusercontent.com/49998080/119726213-41c02900-be47-11eb-9f79-40b6ef1d48ca.PNG
 ***
 
-### DIAGRAMAS DE CASO DE USO
+### DIAGRAMS DE CASO DE USO - PROJETO
 
 ==================================================================================
 
-**CLIENTE - FORNECER FORMA DE PAGAMENTO**
-
-https://user-images.githubusercontent.com/49998080/118201896-f5302300-b42e-11eb-8230-bbcc3bc46a48.PNG
-
-**CLIENTE - SOLICITAR PEDIDO**
-
-https://user-images.githubusercontent.com/49998080/118201933-12fd8800-b42f-11eb-8548-4c4baaa50d27.PNG
-
-**TATUADOR - REGISTRAR TATUAGEM**
-
-https://user-images.githubusercontent.com/49998080/118201949-227cd100-b42f-11eb-8de8-4f4f0dd3c24a.PNG
-
-**TATUADOR - EDITAR DADOS TATUAGEM**
-
-https://user-images.githubusercontent.com/49998080/118201964-2c9ecf80-b42f-11eb-81d4-7bc0cbf32be1.PNG
+https://user-images.githubusercontent.com/49998080/119725926-e7bf6380-be46-11eb-99cf-b795ceaabd74.PNG
 
 ***
 
@@ -64,19 +51,12 @@ https://user-images.githubusercontent.com/49998080/118201964-2c9ecf80-b42f-11eb-
 
 ==================================================================================
 
-**CLIENTE - FORNECER FORMA DE PAGAMENTO**
+**CLIENTE - SOLICITAR PEDIDO**
 
 https://user-images.githubusercontent.com/49998080/118317255-2f9ccd00-b4ce-11eb-8a00-7eac88643328.PNG
 
-**CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/118317346-53f8a980-b4ce-11eb-8b2c-0fdc17d83b95.PNG
-
-**TATUADOR - REGISTRAR TATUAGEM**
-
-https://user-images.githubusercontent.com/49998080/118317404-6672e300-b4ce-11eb-9f0a-239ed6caa7e2.PNG
-
-**TATUADOR - EDITAR DADOS TATUAGEM**
+**TATUADOR - POSTAR TATUAGEM**
 
 https://user-images.githubusercontent.com/49998080/118317373-5d821180-b4ce-11eb-8552-0c210a8c2f9f.PNG
 
