@@ -68,19 +68,19 @@ https://user-images.githubusercontent.com/49998080/118317373-5d821180-b4ce-11eb-
 
 **CLIENTE - FORNECER FORMA PAGAMENTO**
 
-https://user-images.githubusercontent.com/49998080/118202080-80111d80-b42f-11eb-9520-e1e9b70f7568.PNG
+https://user-images.githubusercontent.com/49998080/119744731-ff0c4a00-be62-11eb-928d-11cd75c80bb4.PNG
 
 **CLIENTE - SOLICITAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/118208810-cbcac380-b43d-11eb-9096-a28bd6df99cd.PNG
+https://user-images.githubusercontent.com/49998080/119744709-ef8d0100-be62-11eb-97bf-9d9331dd1bec.PNG
 
-**TATUADOR - REGISTRAR TATUAGEM**
+**CLIENTE - AVALIAR PEDIDO**
 
-https://user-images.githubusercontent.com/49998080/118330309-f9674980-b4dd-11eb-8a7e-d7e2b2292411.PNG
+https://user-images.githubusercontent.com/49998080/119744573-b18fdd00-be62-11eb-8350-c91d4ded56c4.PNG
 
-**TATUADOR - EDITAR DADOS TATUAGEM**
+**TATUADOR - POSTAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/118331760-68916d80-b4df-11eb-941b-c5339b1690d2.PNG
+https://user-images.githubusercontent.com/49998080/119744687-e56b0280-be62-11eb-9f89-fa277370b595.PNG
 
 ***
 
