@@ -83,7 +83,6 @@ https://user-images.githubusercontent.com/49998080/119744573-b18fdd00-be62-11eb-
 https://user-images.githubusercontent.com/49998080/119750410-a0010200-be6f-11eb-9474-124b8b9b8506.PNG
 
 ***
-V
 ### DIAGRAMA DE CLASSES - PROJETO
 
 ==================================================================================
