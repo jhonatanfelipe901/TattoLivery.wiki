@@ -14,7 +14,7 @@ _**INTRODUÇÃO**_
 
 ### DIAGRAMA DE ATIVIDADES
 
-https://user-images.githubusercontent.com/49998080/119853844-ecd3ef80-bee6-11eb-8e40-0ec0337d6554.png
+https://user-images.githubusercontent.com/49998080/119887119-1c482380-bf0a-11eb-902a-33f087b74fb6.PNG
 
 ***
 
