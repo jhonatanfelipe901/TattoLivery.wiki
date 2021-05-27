@@ -33,7 +33,6 @@ https://user-images.githubusercontent.com/49998080/119726038-06255f00-be47-11eb-
 ### TELAS - PROTÓTIPO NAVEGAVEL 
 
 https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&scaling=min-zoom&page-id=0%3A1
-
 **DIAGRAMA DE ESTADO - TELAS**
 
 https://user-images.githubusercontent.com/49998080/119726213-41c02900-be47-11eb-9f79-40b6ef1d48ca.PNG
