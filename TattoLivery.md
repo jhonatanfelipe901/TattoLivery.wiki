@@ -93,7 +93,7 @@ https://user-images.githubusercontent.com/49998080/119750302-629c7480-be6f-11eb-
 ### DIAGRAMA DE COMPONENTES - PROJETO
 
 ==================================================================================
-https://user-images.githubusercontent.com/49998080/119758427-e872ec80-be7c-11eb-826d-3815c668c605.PNG
+https://user-images.githubusercontent.com/49998080/119830983-2d297280-bed3-11eb-912c-25dfd0d63f0a.PNG
 
 ***
 
