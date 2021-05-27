@@ -20,7 +20,7 @@ https://user-images.githubusercontent.com/49998080/119726131-26edb480-be47-11eb-
 
 ### DIAGRAMA DE CLASSE DE DOMÍNIO
 
-https://user-images.githubusercontent.com/49998080/119726088-163d3e80-be47-11eb-8b20-066dce7a5e85.PNG
+https://user-images.githubusercontent.com/49998080/119750345-79db6200-be6f-11eb-8094-13194c2a2b4b.PNG
 
 ***
 
@@ -37,6 +37,7 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 **DIAGRAMA DE ESTADO - TELAS**
 
 https://user-images.githubusercontent.com/49998080/119726213-41c02900-be47-11eb-9f79-40b6ef1d48ca.PNG
+
 ***
 
 ### DIAGRAMA DE CASO DE USO - PROJETO
@@ -79,11 +80,11 @@ https://user-images.githubusercontent.com/49998080/119744573-b18fdd00-be62-11eb-
 
 **TATUADOR - POSTAR TATUAGEM**
 
-https://user-images.githubusercontent.com/49998080/119744687-e56b0280-be62-11eb-9f89-fa277370b595.PNG
+https://user-images.githubusercontent.com/49998080/119750410-a0010200-be6f-11eb-9474-124b8b9b8506.PNG
 
 ***
 
-### DIAGRAMA DE CLASSE (GRASP) - PROJETO DETALHADO
+### DIAGRAMA DE CLASSE - PROJETO
 
 ==================================================================================
-https://user-images.githubusercontent.com/49998080/118429810-e5bc0e80-b6a8-11eb-9dc9-78e6cb3e891c.PNG
+https://user-images.githubusercontent.com/49998080/119750302-629c7480-be6f-11eb-8534-20f4ef1a811a.PNG
