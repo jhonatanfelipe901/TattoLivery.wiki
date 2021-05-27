@@ -17,6 +17,7 @@ _**INTRODUÇÃO**_
 https://user-images.githubusercontent.com/49998080/119887491-97113e80-bf0a-11eb-9796-bd7682ca04c9.PNG
 
 **VIDEO - APRESENTAÇÃO DIAGRAMA DE ATIVIDADES**
+
 https://www.youtube.com/watch?v=oAYjt5t3y14
 
 ***
