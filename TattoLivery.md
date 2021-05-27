@@ -20,6 +20,10 @@ https://user-images.githubusercontent.com/49998080/119887491-97113e80-bf0a-11eb-
 
 https://www.youtube.com/watch?v=oAYjt5t3y14
 
+**VIDEO - ELABORAÇÃO DE VIDEO EXPLICATIVO**
+
+https://youtu.be/yv16kOVPfcg
+
 ***
 
 ### DIAGRAMA DE CLASSE DE DOMÍNIO
