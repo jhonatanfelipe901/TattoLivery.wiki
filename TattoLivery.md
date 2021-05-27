@@ -36,7 +36,7 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 
 **DIAGRAMA DE ESTADO - TELAS**
 
-https://user-images.githubusercontent.com/49998080/119726213-41c02900-be47-11eb-9f79-40b6ef1d48ca.PNG
+https://user-images.githubusercontent.com/49998080/119882032-531b3b00-bf04-11eb-8a65-307ef0052c59.PNG
 
 ***
 
