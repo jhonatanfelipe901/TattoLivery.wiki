@@ -83,8 +83,24 @@ https://user-images.githubusercontent.com/49998080/119744573-b18fdd00-be62-11eb-
 https://user-images.githubusercontent.com/49998080/119750410-a0010200-be6f-11eb-9474-124b8b9b8506.PNG
 
 ***
-
-### DIAGRAMA DE CLASSE - PROJETO
+V
+### DIAGRAMA DE CLASSES - PROJETO
 
 ==================================================================================
 https://user-images.githubusercontent.com/49998080/119750302-629c7480-be6f-11eb-8534-20f4ef1a811a.PNG
+
+***
+
+### DIAGRAMA DE COMPONENTES - PROJETO
+
+==================================================================================
+https://user-images.githubusercontent.com/49998080/119758427-e872ec80-be7c-11eb-826d-3815c668c605.PNG
+
+***
+
+### DIAGRAMA DE PACOTES - PROJETO
+
+==================================================================================
+https://user-images.githubusercontent.com/49998080/119758473-fc1e5300-be7c-11eb-8832-794007c78000.PNG
+
+***
