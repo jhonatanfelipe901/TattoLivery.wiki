@@ -38,6 +38,10 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 
 https://user-images.githubusercontent.com/49998080/119882032-531b3b00-bf04-11eb-8a65-307ef0052c59.PNG
 
+**VIDEO - APRESENTAÇÃO PROTÓTIPO**
+
+https://www.youtube.com/watch?v=SsexT_mmU9A
+
 ***
 
 ### DIAGRAMA DE CASO DE USO - PROJETO
