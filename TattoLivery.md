@@ -16,14 +16,6 @@ _**INTRODUÇÃO**_
 
 https://user-images.githubusercontent.com/49998080/119887491-97113e80-bf0a-11eb-9796-bd7682ca04c9.PNG
 
-**VIDEO - APRESENTAÇÃO DIAGRAMA DE ATIVIDADES**
-
-https://www.youtube.com/watch?v=oAYjt5t3y14
-
-**VIDEO - ELABORAÇÃO DE VIDEO EXPLICATIVO**
-
-https://youtu.be/yv16kOVPfcg
-
 ***
 
 ### DIAGRAMA DE CLASSE DE DOMÍNIO
@@ -45,10 +37,6 @@ https://www.figma.com/proto/tMkZkCVpbVA0l4fl0ktT4h/Untitled?node-id=153%3A536&sc
 **DIAGRAMA DE ESTADO - TELAS**
 
 https://user-images.githubusercontent.com/49998080/119882032-531b3b00-bf04-11eb-8a65-307ef0052c59.PNG
-
-**VIDEO - APRESENTAÇÃO PROTÓTIPO**
-
-https://www.youtube.com/watch?v=SsexT_mmU9A
 
 ***
 
