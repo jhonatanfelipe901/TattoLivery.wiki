@@ -11,7 +11,7 @@ _**INTRODUÇÃO**_
 **Como funciona**: Tattoo artists access the platform and post the photo of the tattoo they want to do along with the description. After that, the user decides whether to accept the service or not exactly as specified by the tattoo artist. That simple. In this way, our system acts clearly and fills a large 'gap' of delivery services in our current society: tattoo via delivery. With quality, assertiveness and ease we will complete this goal!
 
 >
-**In summary**, Our role is to deliver quality work that can be recognized as a major link between technology and tattoo services.
+**In summary**, our role is to deliver quality work that can be recognized as a major link between technology and tattoo services.
 
 
 ### ACTIVITY DIAGRAM
