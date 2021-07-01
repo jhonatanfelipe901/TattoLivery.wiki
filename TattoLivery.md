@@ -54,8 +54,7 @@ https://user-images.githubusercontent.com/49998080/119725926-e7bf6380-be46-11eb-
 
 ==================================================================================
 
-**CLIENT - SEQUENCE DIAGRAMS - USE CASE SPECIFICATION
-**
+**CLIENT - SEQUENCE DIAGRAMS - USE CASE SPECIFICATION**
 
 https://user-images.githubusercontent.com/49998080/119745397-6a0a5080-be64-11eb-8771-95554b1c2a80.PNG
 
