@@ -6,7 +6,7 @@ The project aims to create a possibility for people to get tattoos at home via d
 
 Includes: Activity Diagram, Class Diagram, Domain Class Diagram, State Diagram, Navigable Screen Prototype, Use Case Diagram, Sequence Diagram, Component Diagram and Package Diagram.
 
-_**INTRODUÇÃO**_
+_**ABOUT THE PROJECT**_
 
 **TattoLivery** - This project aims to create a possibility for people to get tattoos at home via delivery.
 >
