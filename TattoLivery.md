@@ -1,8 +1,10 @@
 ## Bem vindo a Wiki do TattoLivery
 
-_**INTEGRANTES**_
+GRASP standards-oriented UML: Documentation of the TattoLivery project.
 
-Jhonatan Felipe do Nascimento, 32091982, git: jhonatanfelipe901
+The project aims to create a possibility for people to get tattoos at home via delivery.
+
+Includes: Activity Diagram, Class Diagram, Domain Class Diagram, State Diagram, Navigable Screen Prototype, Use Case Diagram, Sequence Diagram, Component Diagram and Package Diagram.
 
 _**INTRODUÇÃO**_
 
